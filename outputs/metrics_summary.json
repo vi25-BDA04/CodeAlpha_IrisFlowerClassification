@@ -1,0 +1,140 @@
+{
+  "eda": {
+    "n_rows": 150,
+    "n_features": 4,
+    "missing_values": 0,
+    "duplicate_rows": 1,
+    "class_distribution": {
+      "setosa": 50,
+      "versicolor": 50,
+      "virginica": 50
+    },
+    "correlation_petal_length_width": 0.9629
+  },
+  "modeling": {
+    "train_size": 120,
+    "test_size": 30,
+    "models": [
+      {
+        "model": "Support Vector Machine (RBF)",
+        "cv_mean_accuracy": 0.9666666666666668,
+        "cv_std_accuracy": 0.016666666666666653,
+        "test_accuracy": 0.9666666666666667,
+        "test_precision_macro": 0.9696969696969697,
+        "test_recall_macro": 0.9666666666666667,
+        "test_f1_macro": 0.9665831244778612
+      },
+      {
+        "model": "Logistic Regression",
+        "cv_mean_accuracy": 0.9583333333333334,
+        "cv_std_accuracy": 0.026352313834736508,
+        "test_accuracy": 0.9333333333333333,
+        "test_precision_macro": 0.9333333333333332,
+        "test_recall_macro": 0.9333333333333332,
+        "test_f1_macro": 0.9333333333333332
+      },
+      {
+        "model": "K-Nearest Neighbors (k=5)",
+        "cv_mean_accuracy": 0.9583333333333334,
+        "cv_std_accuracy": 0.026352313834736508,
+        "test_accuracy": 0.9333333333333333,
+        "test_precision_macro": 0.9444444444444445,
+        "test_recall_macro": 0.9333333333333332,
+        "test_f1_macro": 0.9326599326599326
+      },
+      {
+        "model": "Random Forest",
+        "cv_mean_accuracy": 0.95,
+        "cv_std_accuracy": 0.0311804782231162,
+        "test_accuracy": 0.9,
+        "test_precision_macro": 0.9023569023569024,
+        "test_recall_macro": 0.9,
+        "test_f1_macro": 0.899749373433584
+      },
+      {
+        "model": "Decision Tree",
+        "cv_mean_accuracy": 0.9416666666666667,
+        "cv_std_accuracy": 0.020412414523193187,
+        "test_accuracy": 0.9333333333333333,
+        "test_precision_macro": 0.9333333333333332,
+        "test_recall_macro": 0.9333333333333332,
+        "test_f1_macro": 0.9333333333333332
+      }
+    ],
+    "best_model": "Support Vector Machine (RBF)",
+    "best_model_test_accuracy": 0.9666666666666667,
+    "confusion_matrix": [
+      [
+        10,
+        0,
+        0
+      ],
+      [
+        0,
+        9,
+        1
+      ],
+      [
+        0,
+        0,
+        10
+      ]
+    ],
+    "species_names": [
+      "setosa",
+      "versicolor",
+      "virginica"
+    ],
+    "feature_importances_rf": {
+      "sepal_length_cm": 0.1159,
+      "sepal_width_cm": 0.0179,
+      "petal_length_cm": 0.4538,
+      "petal_width_cm": 0.4124
+    },
+    "misclassified_test_samples": [
+      {
+        "row_index": 77,
+        "actual": "versicolor",
+        "predicted": "virginica",
+        "features": {
+          "sepal_length_cm": 6.7,
+          "sepal_width_cm": 3.0,
+          "petal_length_cm": 5.0,
+          "petal_width_cm": 1.7
+        }
+      }
+    ],
+    "sample_predictions": [
+      {
+        "features": {
+          "sepal_length_cm": 5.0,
+          "sepal_width_cm": 3.4,
+          "petal_length_cm": 1.5,
+          "petal_width_cm": 0.2
+        },
+        "predicted_species": "setosa",
+        "confidence_pct": 97.19
+      },
+      {
+        "features": {
+          "sepal_length_cm": 6.0,
+          "sepal_width_cm": 2.8,
+          "petal_length_cm": 4.5,
+          "petal_width_cm": 1.3
+        },
+        "predicted_species": "versicolor",
+        "confidence_pct": 97.26
+      },
+      {
+        "features": {
+          "sepal_length_cm": 6.7,
+          "sepal_width_cm": 3.1,
+          "petal_length_cm": 5.6,
+          "petal_width_cm": 2.3
+        },
+        "predicted_species": "virginica",
+        "confidence_pct": 98.61
+      }
+    ]
+  }
+}
